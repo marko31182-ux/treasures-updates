@@ -1,7 +1,7 @@
 {
- "code": 6,
- "name": "1.4.1",
- "notes": "Test of the new update button. If you can read this in the game, it works.",
- "size": 12202699,
- "sha256": "09108e3e434dd812b6b8519bed0f1e287176118e5b94e1c61839bbbd1a3f07e1"
+ "code": 7,
+ "name": "1.5",
+ "notes": "New name: Brass Diver\nChest chances are shown\nPrivacy page in Settings\nThe game stays clear of the camera hole",
+ "size": 12206795,
+ "sha256": "bad15f02fc1f08dc2b259396b32b98a04cfaa743d12255597fee9a3ad1db9c9d"
 }
